@@ -1,6 +1,6 @@
 # Nanao Game Store UI
 
-Panduan penggunaan dan penjelasan untuk **NanaoUI_TransparencyTabs_MeteorRefined.lua**.
+Panduan penggunaan dan penjelasan untuk **[NanaoUI_TransparencyTabs_MeteorRefined.lua](https://github.com/Nanao-GameSS/UI/blob/main/NanaoUI_TransparencyTabs_MeteorRefined.lua)**.
 
 UI ini adalah contoh antarmuka Roblox bertema navy dan biru. Isinya mencakup jendela yang bisa dipindahkan, tab navigasi, kontrol contoh, pengaturan ukuran, transparansi, serta dekorasi bintang dan meteor.
 
